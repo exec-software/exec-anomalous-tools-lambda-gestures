@@ -1,0 +1,37 @@
+nildata 1
+object
+  schema is "djinn.project.v1"
+  name is "anomalous-tools-lambda-gestures"
+  version is "v1-rc.1"
+  build is an object
+    driver is "project-unit"
+    licenseFile is "license"
+    versionFile is "version"
+    packageFiles is an array
+      item is "README.md"
+      item is "capture.c"
+      item is "capture.sh"
+      item is "compare.py"
+      item is "experiment.py"
+      item is "gestures.py"
+      item is "package.md"
+      item is "preview"
+      item is "replay.ny"
+      item is "scenarios.py"
+      item is "test_replay.py"
+    end array
+    command is an array
+      item is "python3"
+      item is "-B"
+      item is "compare.py"
+      item is "--help"
+    end array
+    test is an array
+      item is "python3"
+      item is "-B"
+      item is "-m"
+      item is "unittest"
+      item is "test_replay"
+    end array
+  end object
+end object
